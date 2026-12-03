@@ -3066,3 +3066,149 @@ t,temperature_f,wind_direction,short_forecast,is_daytime,wind_speed_mph
 2026-12-03 06:00:00+00:00,53,N,Partly Cloudy,False,2.0
 2026-12-03 07:00:00+00:00,52,N,Partly Cloudy,False,2.0
 2026-12-03 08:00:00+00:00,52,N,Partly Cloudy,False,2.0
+2026-12-03 09:00:00+00:00,48,N,Partly Cloudy,False,2.0
+2026-12-03 10:00:00+00:00,48,N,Patchy Fog,False,2.0
+2026-12-03 11:00:00+00:00,48,N,Patchy Fog,True,2.0
+2026-12-03 12:00:00+00:00,48,N,Patchy Fog,True,2.0
+2026-12-03 13:00:00+00:00,51,N,Patchy Fog,True,3.0
+2026-12-03 14:00:00+00:00,55,N,Sunny,True,3.0
+2026-12-03 15:00:00+00:00,59,N,Sunny,True,5.0
+2026-12-03 16:00:00+00:00,62,NE,Sunny,True,5.0
+2026-12-03 17:00:00+00:00,64,NE,Sunny,True,5.0
+2026-12-03 18:00:00+00:00,66,E,Mostly Sunny,True,3.0
+2026-12-03 19:00:00+00:00,66,E,Mostly Sunny,True,3.0
+2026-12-03 20:00:00+00:00,65,E,Mostly Sunny,True,3.0
+2026-12-03 21:00:00+00:00,64,E,Partly Sunny,True,3.0
+2026-12-03 22:00:00+00:00,62,E,Partly Sunny,True,2.0
+2026-12-03 23:00:00+00:00,60,E,Mostly Cloudy,False,2.0
+2026-12-04 00:00:00+00:00,59,E,Mostly Cloudy,False,1.0
+2026-12-04 01:00:00+00:00,58,E,Mostly Cloudy,False,1.0
+2026-12-04 02:00:00+00:00,58,E,Mostly Cloudy,False,1.0
+2026-12-04 03:00:00+00:00,58,E,Mostly Cloudy,False,1.0
+2026-12-04 04:00:00+00:00,58,E,Mostly Cloudy,False,1.0
+2026-12-04 05:00:00+00:00,58,E,Mostly Cloudy,False,1.0
+2026-12-04 06:00:00+00:00,58,E,Mostly Cloudy,False,1.0
+2026-12-04 07:00:00+00:00,58,E,Mostly Cloudy,False,1.0
+2026-12-04 08:00:00+00:00,58,E,Mostly Cloudy,False,2.0
+2026-12-04 09:00:00+00:00,58,E,Mostly Cloudy,False,2.0
+2026-12-04 10:00:00+00:00,58,E,Mostly Cloudy,False,2.0
+2026-12-04 11:00:00+00:00,59,E,Slight Chance Rain Showers,True,2.0
+2026-12-04 12:00:00+00:00,60,E,Chance Rain Showers,True,3.0
+2026-12-04 13:00:00+00:00,62,E,Chance Rain Showers,True,5.0
+2026-12-04 14:00:00+00:00,64,E,Chance Rain Showers,True,6.0
+2026-12-04 15:00:00+00:00,66,SE,Chance Rain Showers,True,7.0
+2026-12-04 16:00:00+00:00,68,SE,Chance Rain Showers,True,7.0
+2026-12-04 17:00:00+00:00,69,SE,Chance Rain Showers,True,7.0
+2026-12-04 18:00:00+00:00,70,SE,Chance Rain Showers,True,7.0
+2026-12-04 19:00:00+00:00,69,SE,Chance Rain Showers,True,7.0
+2026-12-04 20:00:00+00:00,68,SE,Chance Rain Showers,True,7.0
+2026-12-04 21:00:00+00:00,67,S,Chance Rain Showers,True,7.0
+2026-12-04 22:00:00+00:00,67,S,Chance Rain Showers,True,6.0
+2026-12-04 23:00:00+00:00,66,S,Chance Rain Showers,False,5.0
+2026-12-05 00:00:00+00:00,66,S,Showers And Thunderstorms Likely,False,5.0
+2026-12-05 01:00:00+00:00,66,S,Showers And Thunderstorms Likely,False,5.0
+2026-12-05 02:00:00+00:00,66,S,Showers And Thunderstorms Likely,False,5.0
+2026-12-05 03:00:00+00:00,65,S,Showers And Thunderstorms Likely,False,5.0
+2026-12-05 04:00:00+00:00,66,S,Showers And Thunderstorms Likely,False,5.0
+2026-12-05 05:00:00+00:00,66,S,Showers And Thunderstorms Likely,False,5.0
+2026-12-05 06:00:00+00:00,66,S,Rain Showers Likely,False,5.0
+2026-12-05 07:00:00+00:00,67,S,Rain Showers Likely,False,5.0
+2026-12-05 08:00:00+00:00,68,SW,Rain Showers Likely,False,5.0
+2026-12-05 09:00:00+00:00,69,SW,Rain Showers Likely,False,5.0
+2026-12-05 10:00:00+00:00,68,SW,Rain Showers Likely,False,5.0
+2026-12-05 11:00:00+00:00,67,SW,Rain Showers Likely,True,5.0
+2026-12-05 12:00:00+00:00,67,SW,Chance Rain Showers,True,5.0
+2026-12-05 13:00:00+00:00,68,SW,Chance Rain Showers,True,6.0
+2026-12-05 14:00:00+00:00,70,SW,Chance Rain Showers,True,6.0
+2026-12-05 15:00:00+00:00,71,SW,Chance Rain Showers,True,7.0
+2026-12-05 16:00:00+00:00,72,SW,Chance Rain Showers,True,7.0
+2026-12-05 17:00:00+00:00,73,SW,Chance Rain Showers,True,7.0
+2026-12-05 18:00:00+00:00,74,SW,Partly Sunny,True,8.0
+2026-12-05 19:00:00+00:00,73,SW,Partly Sunny,True,7.0
+2026-12-05 20:00:00+00:00,73,SW,Partly Sunny,True,6.0
+2026-12-05 21:00:00+00:00,73,SW,Partly Sunny,True,6.0
+2026-12-05 22:00:00+00:00,71,SW,Partly Sunny,True,5.0
+2026-12-05 23:00:00+00:00,69,SW,Mostly Cloudy,False,3.0
+2026-12-06 00:00:00+00:00,67,SW,Mostly Cloudy,False,2.0
+2026-12-06 01:00:00+00:00,66,SW,Mostly Cloudy,False,2.0
+2026-12-06 02:00:00+00:00,66,SW,Mostly Cloudy,False,1.0
+2026-12-06 03:00:00+00:00,66,SW,Mostly Cloudy,False,1.0
+2026-12-06 04:00:00+00:00,65,W,Mostly Cloudy,False,1.0
+2026-12-06 05:00:00+00:00,65,W,Mostly Cloudy,False,1.0
+2026-12-06 06:00:00+00:00,65,W,Mostly Cloudy,False,1.0
+2026-12-06 07:00:00+00:00,65,W,Mostly Cloudy,False,1.0
+2026-12-06 08:00:00+00:00,64,NW,Mostly Cloudy,False,2.0
+2026-12-06 09:00:00+00:00,64,NW,Mostly Cloudy,False,2.0
+2026-12-06 10:00:00+00:00,63,NW,Mostly Cloudy,False,2.0
+2026-12-06 11:00:00+00:00,63,N,Partly Sunny,True,2.0
+2026-12-06 12:00:00+00:00,63,N,Partly Sunny,True,2.0
+2026-12-06 13:00:00+00:00,64,N,Partly Sunny,True,2.0
+2026-12-06 14:00:00+00:00,66,NE,Partly Sunny,True,3.0
+2026-12-06 15:00:00+00:00,67,E,Partly Sunny,True,5.0
+2026-12-06 16:00:00+00:00,68,E,Partly Sunny,True,5.0
+2026-12-06 17:00:00+00:00,69,SE,Partly Sunny,True,6.0
+2026-12-06 18:00:00+00:00,70,SE,Partly Sunny,True,7.0
+2026-12-06 19:00:00+00:00,70,SE,Partly Sunny,True,7.0
+2026-12-06 20:00:00+00:00,69,SE,Partly Sunny,True,7.0
+2026-12-06 21:00:00+00:00,68,SE,Partly Sunny,True,6.0
+2026-12-06 22:00:00+00:00,67,SE,Partly Sunny,True,6.0
+2026-12-06 23:00:00+00:00,66,SE,Mostly Cloudy,False,5.0
+2026-12-07 00:00:00+00:00,65,SE,Slight Chance Showers And Thunderstorms,False,5.0
+2026-12-07 01:00:00+00:00,65,S,Slight Chance Showers And Thunderstorms,False,5.0
+2026-12-07 02:00:00+00:00,66,S,Slight Chance Showers And Thunderstorms,False,5.0
+2026-12-07 03:00:00+00:00,66,S,Slight Chance Showers And Thunderstorms,False,6.0
+2026-12-07 04:00:00+00:00,67,S,Slight Chance Showers And Thunderstorms,False,7.0
+2026-12-07 05:00:00+00:00,68,S,Slight Chance Showers And Thunderstorms,False,8.0
+2026-12-07 06:00:00+00:00,69,S,Chance Showers And Thunderstorms,False,9.0
+2026-12-07 07:00:00+00:00,69,S,Chance Showers And Thunderstorms,False,10.0
+2026-12-07 08:00:00+00:00,68,SW,Chance Showers And Thunderstorms,False,12.0
+2026-12-07 09:00:00+00:00,68,SW,Chance Showers And Thunderstorms,False,13.0
+2026-12-07 10:00:00+00:00,69,SW,Chance Showers And Thunderstorms,False,14.0
+2026-12-07 11:00:00+00:00,70,SW,Chance Showers And Thunderstorms,True,15.0
+2026-12-07 12:00:00+00:00,71,SW,Chance Showers And Thunderstorms,True,15.0
+2026-12-07 13:00:00+00:00,72,SW,Chance Showers And Thunderstorms,True,16.0
+2026-12-07 14:00:00+00:00,72,SW,Chance Showers And Thunderstorms,True,16.0
+2026-12-07 15:00:00+00:00,72,SW,Chance Showers And Thunderstorms,True,17.0
+2026-12-07 16:00:00+00:00,73,SW,Chance Showers And Thunderstorms,True,18.0
+2026-12-07 17:00:00+00:00,73,SW,Chance Showers And Thunderstorms,True,18.0
+2026-12-07 18:00:00+00:00,72,SW,Showers And Thunderstorms Likely,True,18.0
+2026-12-07 19:00:00+00:00,73,SW,Showers And Thunderstorms Likely,True,18.0
+2026-12-07 20:00:00+00:00,73,SW,Showers And Thunderstorms Likely,True,17.0
+2026-12-07 21:00:00+00:00,72,SW,Showers And Thunderstorms Likely,True,16.0
+2026-12-07 22:00:00+00:00,72,SW,Showers And Thunderstorms Likely,True,14.0
+2026-12-07 23:00:00+00:00,70,SW,Showers And Thunderstorms Likely,False,13.0
+2026-12-08 00:00:00+00:00,68,SW,Chance Rain Showers,False,12.0
+2026-12-08 01:00:00+00:00,67,W,Chance Rain Showers,False,10.0
+2026-12-08 02:00:00+00:00,65,W,Chance Rain Showers,False,9.0
+2026-12-08 03:00:00+00:00,64,W,Chance Rain Showers,False,9.0
+2026-12-08 04:00:00+00:00,63,W,Chance Rain Showers,False,9.0
+2026-12-08 05:00:00+00:00,62,NW,Chance Rain Showers,False,8.0
+2026-12-08 06:00:00+00:00,61,NW,Partly Cloudy,False,8.0
+2026-12-08 07:00:00+00:00,59,N,Partly Cloudy,False,8.0
+2026-12-08 08:00:00+00:00,58,N,Partly Cloudy,False,9.0
+2026-12-08 09:00:00+00:00,56,N,Partly Cloudy,False,9.0
+2026-12-08 10:00:00+00:00,54,N,Partly Cloudy,False,9.0
+2026-12-08 11:00:00+00:00,53,N,Mostly Sunny,True,9.0
+2026-12-08 12:00:00+00:00,52,N,Sunny,True,9.0
+2026-12-08 13:00:00+00:00,54,N,Sunny,True,10.0
+2026-12-08 14:00:00+00:00,55,N,Sunny,True,10.0
+2026-12-08 15:00:00+00:00,57,N,Sunny,True,10.0
+2026-12-08 16:00:00+00:00,58,N,Sunny,True,10.0
+2026-12-08 17:00:00+00:00,59,N,Sunny,True,10.0
+2026-12-08 18:00:00+00:00,60,N,Mostly Sunny,True,10.0
+2026-12-08 19:00:00+00:00,60,N,Mostly Sunny,True,9.0
+2026-12-08 20:00:00+00:00,60,N,Mostly Sunny,True,9.0
+2026-12-08 21:00:00+00:00,59,N,Mostly Sunny,True,9.0
+2026-12-08 22:00:00+00:00,57,N,Mostly Sunny,True,8.0
+2026-12-08 23:00:00+00:00,55,N,Partly Cloudy,False,7.0
+2026-12-09 00:00:00+00:00,52,N,Partly Cloudy,False,6.0
+2026-12-09 01:00:00+00:00,52,N,Partly Cloudy,False,6.0
+2026-12-09 02:00:00+00:00,51,N,Partly Cloudy,False,5.0
+2026-12-09 03:00:00+00:00,51,N,Partly Cloudy,False,5.0
+2026-12-09 04:00:00+00:00,50,N,Partly Cloudy,False,5.0
+2026-12-09 05:00:00+00:00,50,N,Partly Cloudy,False,5.0
+2026-12-09 06:00:00+00:00,49,N,Partly Cloudy,False,5.0
+2026-12-09 07:00:00+00:00,48,N,Partly Cloudy,False,5.0
+2026-12-09 08:00:00+00:00,47,N,Partly Cloudy,False,5.0
+2026-12-09 09:00:00+00:00,46,N,Partly Cloudy,False,6.0
+2026-12-09 10:00:00+00:00,45,N,Partly Cloudy,False,6.0
