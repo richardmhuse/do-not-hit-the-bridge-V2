@@ -3212,3 +3212,29 @@ t,temperature_f,wind_direction,short_forecast,is_daytime,wind_speed_mph
 2026-12-09 08:00:00+00:00,47,N,Partly Cloudy,False,5.0
 2026-12-09 09:00:00+00:00,46,N,Partly Cloudy,False,6.0
 2026-12-09 10:00:00+00:00,45,N,Partly Cloudy,False,6.0
+2026-12-09 11:00:00+00:00,48,N,Slight Chance Rain Showers,True,7.0
+2026-12-09 12:00:00+00:00,49,N,Chance Rain Showers,True,7.0
+2026-12-09 13:00:00+00:00,51,N,Chance Rain Showers,True,7.0
+2026-12-09 14:00:00+00:00,53,N,Chance Rain Showers,True,7.0
+2026-12-09 15:00:00+00:00,56,N,Chance Rain Showers,True,7.0
+2026-12-09 16:00:00+00:00,57,N,Chance Rain Showers,True,8.0
+2026-12-09 17:00:00+00:00,59,N,Chance Rain Showers,True,8.0
+2026-12-09 18:00:00+00:00,60,N,Chance Rain Showers,True,8.0
+2026-12-09 19:00:00+00:00,61,N,Chance Rain Showers,True,8.0
+2026-12-09 20:00:00+00:00,62,NE,Chance Rain Showers,True,8.0
+2026-12-09 21:00:00+00:00,62,NE,Chance Rain Showers,True,7.0
+2026-12-09 22:00:00+00:00,60,NE,Chance Rain Showers,True,7.0
+2026-12-09 23:00:00+00:00,59,NE,Chance Rain Showers,False,6.0
+2026-12-10 00:00:00+00:00,57,NE,Rain Showers Likely,False,5.0
+2026-12-10 01:00:00+00:00,57,NE,Rain Showers Likely,False,5.0
+2026-12-10 02:00:00+00:00,56,NE,Rain Showers Likely,False,5.0
+2026-12-10 03:00:00+00:00,56,NE,Rain Showers Likely,False,5.0
+2026-12-10 04:00:00+00:00,57,NE,Rain Showers Likely,False,5.0
+2026-12-10 05:00:00+00:00,57,N,Rain Showers Likely,False,5.0
+2026-12-10 06:00:00+00:00,57,N,Rain Showers Likely,False,6.0
+2026-12-10 07:00:00+00:00,57,N,Rain Showers Likely,False,6.0
+2026-12-10 08:00:00+00:00,57,N,Rain Showers Likely,False,7.0
+2026-12-10 09:00:00+00:00,56,N,Rain Showers Likely,False,8.0
+2026-12-10 10:00:00+00:00,56,N,Rain Showers Likely,False,8.0
+2026-12-10 11:00:00+00:00,56,N,Rain Showers Likely,True,8.0
+2026-12-10 12:00:00+00:00,56,N,Rain Showers Likely,True,9.0

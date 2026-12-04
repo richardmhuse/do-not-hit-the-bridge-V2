@@ -1,5 +1,5 @@
 {
-  "trained_at": "2026-12-03T00:11:16.598424+00:00",
+  "trained_at": "2026-12-04T01:55:24.851941+00:00",
   "target": "tide_residual",
   "feature_cols": [
     "tide_ft",
@@ -36,10 +36,10 @@
     "tide_residual_lag12",
     "tide_residual_lag24"
   ],
-  "n_train": 6478,
-  "n_test": 1357,
-  "mae": 0.07334393636165351,
-  "rmse": 0.14967365004105967,
+  "n_train": 6509,
+  "n_test": 1349,
+  "mae": 0.04955126165233722,
+  "rmse": 0.10106242508465921,
   "test_days": 5,
   "xgb_params": {
     "n_estimators": 400,
