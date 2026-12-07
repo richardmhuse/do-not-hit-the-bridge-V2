@@ -3312,3 +3312,15 @@ t,temperature_f,wind_direction,short_forecast,is_daytime,wind_speed_mph
 2026-12-13 12:00:00+00:00,50,SE,Mostly Sunny,True,2.0
 2026-12-13 13:00:00+00:00,53,SE,Mostly Sunny,True,3.0
 2026-12-13 14:00:00+00:00,57,SE,Mostly Sunny,True,3.0
+2026-12-13 15:00:00+00:00,60,E,Mostly Sunny,True,5.0
+2026-12-13 16:00:00+00:00,63,SE,Mostly Sunny,True,6.0
+2026-12-13 17:00:00+00:00,65,SE,Mostly Sunny,True,7.0
+2026-12-13 18:00:00+00:00,66,SE,Mostly Sunny,True,8.0
+2026-12-13 19:00:00+00:00,67,SE,Mostly Sunny,True,8.0
+2026-12-13 20:00:00+00:00,67,SE,Mostly Sunny,True,8.0
+2026-12-13 21:00:00+00:00,66,SE,Mostly Sunny,True,7.0
+2026-12-13 22:00:00+00:00,65,SE,Mostly Sunny,True,7.0
+2026-12-13 23:00:00+00:00,62,SE,Partly Cloudy,False,6.0
+2026-12-14 00:00:00+00:00,60,SE,Chance Rain Showers,False,6.0
+2026-12-14 01:00:00+00:00,60,SE,Chance Rain Showers,False,5.0
+2026-12-14 02:00:00+00:00,61,SE,Chance Rain Showers,False,6.0
