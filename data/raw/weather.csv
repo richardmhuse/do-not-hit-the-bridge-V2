@@ -3324,3 +3324,15 @@ t,temperature_f,wind_direction,short_forecast,is_daytime,wind_speed_mph
 2026-12-14 00:00:00+00:00,60,SE,Chance Rain Showers,False,6.0
 2026-12-14 01:00:00+00:00,60,SE,Chance Rain Showers,False,5.0
 2026-12-14 02:00:00+00:00,61,SE,Chance Rain Showers,False,6.0
+2026-12-14 03:00:00+00:00,62,SE,Chance Rain Showers,False,7.0
+2026-12-14 04:00:00+00:00,62,SE,Chance Rain Showers,False,7.0
+2026-12-14 05:00:00+00:00,62,SE,Chance Rain Showers,False,7.0
+2026-12-14 06:00:00+00:00,62,SE,Rain Showers,False,8.0
+2026-12-14 07:00:00+00:00,61,SE,Rain Showers,False,8.0
+2026-12-14 08:00:00+00:00,60,SE,Rain Showers,False,9.0
+2026-12-14 09:00:00+00:00,59,SE,Rain Showers,False,9.0
+2026-12-14 10:00:00+00:00,60,SE,Rain Showers,False,9.0
+2026-12-14 11:00:00+00:00,62,SE,Rain Showers,True,9.0
+2026-12-14 12:00:00+00:00,64,SE,Rain Showers Likely,True,9.0
+2026-12-14 13:00:00+00:00,65,SE,Rain Showers Likely,True,10.0
+2026-12-14 14:00:00+00:00,66,S,Rain Showers Likely,True,12.0
