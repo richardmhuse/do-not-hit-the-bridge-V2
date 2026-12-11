@@ -3404,3 +3404,18 @@ t,temperature_f,wind_direction,short_forecast,is_daytime,wind_speed_mph
 2026-12-17 08:00:00+00:00,41,NW,Mostly Clear,False,2.0
 2026-12-17 09:00:00+00:00,40,NW,Mostly Clear,False,2.0
 2026-12-17 10:00:00+00:00,39,NW,Mostly Clear,False,3.0
+2026-12-17 11:00:00+00:00,39,NW,Sunny,True,5.0
+2026-12-17 12:00:00+00:00,40,NW,Slight Chance Rain Showers,True,5.0
+2026-12-17 13:00:00+00:00,42,NW,Slight Chance Rain Showers,True,5.0
+2026-12-17 14:00:00+00:00,46,W,Slight Chance Rain Showers,True,6.0
+2026-12-17 15:00:00+00:00,49,W,Slight Chance Rain Showers,True,7.0
+2026-12-17 16:00:00+00:00,52,SW,Slight Chance Rain Showers,True,7.0
+2026-12-17 17:00:00+00:00,54,SW,Slight Chance Rain Showers,True,8.0
+2026-12-17 18:00:00+00:00,56,SW,Slight Chance Rain Showers,True,9.0
+2026-12-17 19:00:00+00:00,57,SW,Slight Chance Rain Showers,True,9.0
+2026-12-17 20:00:00+00:00,57,SW,Slight Chance Rain Showers,True,9.0
+2026-12-17 21:00:00+00:00,56,SW,Slight Chance Rain Showers,True,9.0
+2026-12-17 22:00:00+00:00,55,SW,Slight Chance Rain Showers,True,8.0
+2026-12-17 23:00:00+00:00,53,W,Slight Chance Rain Showers,False,7.0
+2026-12-18 00:00:00+00:00,52,W,Slight Chance Rain Showers,False,6.0
+2026-12-18 01:00:00+00:00,50,W,Slight Chance Rain Showers,False,5.0
