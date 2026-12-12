@@ -3436,3 +3436,19 @@ t,temperature_f,wind_direction,short_forecast,is_daytime,wind_speed_mph
 2026-12-18 16:00:00+00:00,50,N,Mostly Sunny,True,8.0
 2026-12-18 17:00:00+00:00,52,N,Mostly Sunny,True,8.0
 2026-12-18 18:00:00+00:00,53,N,Sunny,True,8.0
+2026-12-18 19:00:00+00:00,52,NW,Sunny,True,8.0
+2026-12-18 20:00:00+00:00,51,NW,Sunny,True,8.0
+2026-12-18 21:00:00+00:00,50,NW,Sunny,True,7.0
+2026-12-18 22:00:00+00:00,48,NW,Sunny,True,6.0
+2026-12-18 23:00:00+00:00,46,NW,Clear,False,5.0
+2026-12-19 00:00:00+00:00,44,NW,Clear,False,3.0
+2026-12-19 01:00:00+00:00,43,NW,Clear,False,3.0
+2026-12-19 02:00:00+00:00,42,NW,Clear,False,3.0
+2026-12-19 03:00:00+00:00,42,NW,Clear,False,3.0
+2026-12-19 04:00:00+00:00,41,NW,Clear,False,3.0
+2026-12-19 05:00:00+00:00,41,N,Clear,False,3.0
+2026-12-19 06:00:00+00:00,40,N,Mostly Clear,False,3.0
+2026-12-19 07:00:00+00:00,40,N,Mostly Clear,False,5.0
+2026-12-19 08:00:00+00:00,39,N,Mostly Clear,False,5.0
+2026-12-19 09:00:00+00:00,38,N,Mostly Clear,False,5.0
+2026-12-19 10:00:00+00:00,37,N,Mostly Clear,False,5.0
