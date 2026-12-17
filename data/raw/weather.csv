@@ -3556,3 +3556,9 @@ t,temperature_f,wind_direction,short_forecast,is_daytime,wind_speed_mph
 2026-12-23 16:00:00+00:00,69,S,Rain Showers Likely,True,14.0
 2026-12-23 17:00:00+00:00,70,S,Rain Showers Likely,True,15.0
 2026-12-23 18:00:00+00:00,70,S,Rain Showers Likely,True,15.0
+2026-12-23 19:00:00+00:00,70,S,Rain Showers Likely,True,15.0
+2026-12-23 20:00:00+00:00,70,S,Rain Showers Likely,True,15.0
+2026-12-23 21:00:00+00:00,70,S,Rain Showers Likely,True,15.0
+2026-12-23 22:00:00+00:00,69,S,Rain Showers Likely,True,13.0
+2026-12-23 23:00:00+00:00,68,S,Rain Showers Likely,False,12.0
+2026-12-24 00:00:00+00:00,66,S,Rain Showers Likely,False,10.0
