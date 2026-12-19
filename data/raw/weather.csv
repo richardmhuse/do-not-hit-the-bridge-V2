@@ -3611,3 +3611,8 @@ t,temperature_f,wind_direction,short_forecast,is_daytime,wind_speed_mph
 2026-12-25 23:00:00+00:00,49,W,Chance Rain Showers,False,8.0
 2026-12-26 00:00:00+00:00,48,W,Chance Rain Showers,False,7.0
 2026-12-26 01:00:00+00:00,48,W,Chance Rain Showers,False,7.0
+2026-12-26 02:00:00+00:00,40,W,Partly Cloudy,False,7.0
+2026-12-26 03:00:00+00:00,40,W,Partly Cloudy,False,7.0
+2026-12-26 04:00:00+00:00,39,W,Partly Cloudy,False,7.0
+2026-12-26 05:00:00+00:00,38,NW,Partly Cloudy,False,6.0
+2026-12-26 06:00:00+00:00,37,NW,Mostly Clear,False,6.0
