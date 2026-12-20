@@ -1,5 +1,5 @@
 {
-  "trained_at": "2026-12-20T07:50:21.682777+00:00",
+  "trained_at": "2026-12-20T14:14:17.117160+00:00",
   "name": "residual_12h",
   "task": "horizon_residual",
   "feature_cols": [
@@ -38,12 +38,12 @@
     "tide_residual_lag24"
   ],
   "metrics": {
-    "residual_mae_ft": 0.5180403099677149,
-    "residual_rmse_ft": 0.6406535181717157,
-    "n_test": 1352,
-    "level_mae_ft": 0.5180403099677149,
-    "level_rmse_ft": 0.6406535181717157,
-    "n_train": 6362,
+    "residual_mae_ft": 0.4786719850959896,
+    "residual_rmse_ft": 0.5901608384896229,
+    "n_test": 1359,
+    "level_mae_ft": 0.4786719850959896,
+    "level_rmse_ft": 0.5901608384896229,
+    "n_train": 6433,
     "steps": 144,
     "lead_hours": 12
   },
