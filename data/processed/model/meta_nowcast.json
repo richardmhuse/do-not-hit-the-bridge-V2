@@ -1,5 +1,5 @@
 {
-  "trained_at": "2026-12-26T05:20:51.281080+00:00",
+  "trained_at": "2026-12-26T12:45:29.041701+00:00",
   "name": "nowcast",
   "task": "nowcast",
   "feature_cols": [
@@ -38,12 +38,12 @@
     "tide_residual_lag24"
   ],
   "metrics": {
-    "residual_mae_ft": 0.378606758957964,
-    "residual_rmse_ft": 1.5400632355919432,
+    "residual_mae_ft": 0.37395797132156355,
+    "residual_rmse_ft": 1.5263840625176872,
     "n_test": 1180,
-    "level_mae_ft": 0.378606758957964,
-    "level_rmse_ft": 1.5400632355919432,
-    "n_train": 6509
+    "level_mae_ft": 0.37395797132156355,
+    "level_rmse_ft": 1.5263840625176872,
+    "n_train": 6599
   },
   "xgb_params": {
     "n_estimators": 400,

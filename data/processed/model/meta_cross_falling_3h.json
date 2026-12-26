@@ -1,5 +1,5 @@
 {
-  "trained_at": "2026-12-26T05:20:59.175021+00:00",
+  "trained_at": "2026-12-26T12:45:35.968726+00:00",
   "name": "cross_falling_3h",
   "task": "crossover_falling",
   "feature_cols": [
@@ -38,16 +38,16 @@
     "tide_residual_lag24"
   ],
   "metrics": {
-    "accuracy": 0.8841832324978393,
-    "precision": 0.9436619718309859,
-    "recall": 0.694300518134715,
-    "f1": 0.8,
-    "auc": 0.9548396201689482,
-    "brier": 0.09698335826396942,
-    "n_test": 1157,
-    "pos_rate_test": 0.33362143474503025,
-    "scale_pos_weight": 2.6679841897233203,
-    "n_train": 6496,
+    "accuracy": 0.8923728813559322,
+    "precision": 0.9548387096774194,
+    "recall": 0.7237163814180929,
+    "f1": 0.8233657858136301,
+    "auc": 0.9531329775257739,
+    "brier": 0.09646110236644745,
+    "n_test": 1180,
+    "pos_rate_test": 0.3466101694915254,
+    "scale_pos_weight": 2.7058159232072274,
+    "n_train": 6563,
     "lead_hours": 3,
     "steps": 36
   },
