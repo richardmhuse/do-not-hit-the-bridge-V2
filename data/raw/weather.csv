@@ -3790,3 +3790,10 @@ t,temperature_f,wind_direction,short_forecast,is_daytime,wind_speed_mph
 2027-01-02 10:00:00+00:00,37,N,Mostly Clear,False,6.0
 2027-01-02 11:00:00+00:00,37,N,Sunny,True,6.0
 2027-01-02 12:00:00+00:00,38,N,Sunny,True,6.0
+2027-01-02 13:00:00+00:00,39,N,Sunny,True,8.0
+2027-01-02 14:00:00+00:00,43,N,Sunny,True,8.0
+2027-01-02 15:00:00+00:00,47,N,Sunny,True,9.0
+2027-01-02 16:00:00+00:00,50,N,Sunny,True,9.0
+2027-01-02 17:00:00+00:00,52,N,Sunny,True,10.0
+2027-01-02 18:00:00+00:00,54,N,Sunny,True,9.0
+2027-01-02 19:00:00+00:00,54,N,Sunny,True,9.0
