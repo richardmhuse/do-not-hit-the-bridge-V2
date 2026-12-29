@@ -3839,3 +3839,11 @@ t,temperature_f,wind_direction,short_forecast,is_daytime,wind_speed_mph
 2027-01-04 11:00:00+00:00,34,N,Mostly Sunny,True,7.0
 2027-01-04 12:00:00+00:00,36,N,Mostly Sunny,True,8.0
 2027-01-04 13:00:00+00:00,38,N,Mostly Sunny,True,8.0
+2027-01-04 14:00:00+00:00,40,N,Mostly Sunny,True,8.0
+2027-01-04 15:00:00+00:00,44,N,Mostly Sunny,True,9.0
+2027-01-04 16:00:00+00:00,48,N,Mostly Sunny,True,9.0
+2027-01-04 17:00:00+00:00,51,NE,Mostly Sunny,True,9.0
+2027-01-04 18:00:00+00:00,53,NE,Mostly Sunny,True,9.0
+2027-01-04 19:00:00+00:00,54,NE,Mostly Sunny,True,9.0
+2027-01-04 20:00:00+00:00,55,NE,Mostly Sunny,True,9.0
+2027-01-04 21:00:00+00:00,54,NE,Mostly Sunny,True,9.0
