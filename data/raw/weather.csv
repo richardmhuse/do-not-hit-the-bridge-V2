@@ -3895,3 +3895,11 @@ t,temperature_f,wind_direction,short_forecast,is_daytime,wind_speed_mph
 2027-01-06 19:00:00+00:00,62,E,Chance Rain Showers,True,10.0
 2027-01-06 20:00:00+00:00,63,E,Chance Rain Showers,True,10.0
 2027-01-06 21:00:00+00:00,62,E,Chance Rain Showers,True,9.0
+2027-01-06 22:00:00+00:00,60,NE,Chance Rain Showers,True,7.0
+2027-01-06 23:00:00+00:00,58,NE,Chance Rain Showers,False,6.0
+2027-01-07 00:00:00+00:00,56,NE,Chance Rain Showers,False,5.0
+2027-01-07 01:00:00+00:00,55,NE,Chance Rain Showers,False,5.0
+2027-01-07 02:00:00+00:00,54,NE,Chance Rain Showers,False,5.0
+2027-01-07 03:00:00+00:00,54,N,Chance Rain Showers,False,5.0
+2027-01-07 04:00:00+00:00,53,N,Chance Rain Showers,False,5.0
+2027-01-07 05:00:00+00:00,52,N,Chance Rain Showers,False,5.0
