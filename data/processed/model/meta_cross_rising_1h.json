@@ -1,5 +1,5 @@
 {
-  "trained_at": "2027-01-01T16:33:25.892659+00:00",
+  "trained_at": "2027-01-01T22:39:47.063300+00:00",
   "name": "cross_rising_1h",
   "task": "crossover_rising",
   "feature_cols": [
@@ -38,16 +38,16 @@
     "tide_residual_lag24"
   ],
   "metrics": {
-    "accuracy": 0.9577259475218659,
-    "precision": 0.9339622641509434,
-    "recall": 0.66,
-    "f1": 0.7734375,
-    "auc": 0.9072558647026732,
-    "brier": 0.038506172597408295,
+    "accuracy": 0.9584548104956269,
+    "precision": 0.9126984126984127,
+    "recall": 0.7142857142857143,
+    "f1": 0.8013937282229965,
+    "auc": 0.9648511829964457,
+    "brier": 0.03756493702530861,
     "n_test": 1372,
-    "pos_rate_test": 0.10932944606413994,
-    "scale_pos_weight": 9.641447368421053,
-    "n_train": 6470,
+    "pos_rate_test": 0.11734693877551021,
+    "scale_pos_weight": 9.742200328407225,
+    "n_train": 6542,
     "lead_hours": 1,
     "steps": 12
   },

@@ -3925,3 +3925,9 @@ t,temperature_f,wind_direction,short_forecast,is_daytime,wind_speed_mph
 2027-01-08 01:00:00+00:00,54,NW,Slight Chance Rain Showers,False,5.0
 2027-01-08 02:00:00+00:00,52,NW,Slight Chance Rain Showers,False,5.0
 2027-01-08 03:00:00+00:00,50,NW,Slight Chance Rain Showers,False,5.0
+2027-01-08 04:00:00+00:00,52,NW,Slight Chance Rain Showers,False,3.0
+2027-01-08 05:00:00+00:00,51,NW,Slight Chance Rain Showers,False,3.0
+2027-01-08 06:00:00+00:00,50,NW,Partly Cloudy,False,3.0
+2027-01-08 07:00:00+00:00,50,NW,Partly Cloudy,False,3.0
+2027-01-08 08:00:00+00:00,49,NW,Partly Cloudy,False,3.0
+2027-01-08 09:00:00+00:00,49,NW,Partly Cloudy,False,3.0
